@@ -11,7 +11,7 @@ const PlaylistDetail = () => {
     getPlaylistDetails(1);
   }, []);
 
-  useEffect(() => {}, [playlist]);
+  useEffect(() => { }, [playlist]);
 
   if (isLoading) {
     return <LoadingScreen key={location.pathname} />;
@@ -21,6 +21,9 @@ const PlaylistDetail = () => {
     <div
       className={`w-auto flex flex-col sm:flex-row items-center sm:items-end gap-5 px-10 sm:rounded-tr-2xl relative py-5 overflow-hidden`}
     >
+
+    {/* <div className="text-base absolute right-4 top-2 text-white z-50">kutukalanMusic</div> */}
+
       <div className="sm:absolute h-full w-full bg-gradient-to-r from-black to-white/60"></div>
       <div className="sm:hidden absolute h-70 w-full bg-gradient-to-t from-white/20 to-black "></div>
       <div
@@ -33,6 +36,7 @@ const PlaylistDetail = () => {
           className="h-full w-full object-cover brightness-80 sm:brightness-60"
         />
       </div>
+
       <div className="flex flex-col gap-4 mb-2 sm:flex hidden z-20 md:mb-4">
         <div className="flex flex-col">
           <h1 className="text-[clamp(2.5rem,4vw,3.25rem)] 3xl:text-[clamp(3rem,4vw,4rem)] 4xl:text-[clamp(4rem,4vw,5rem)] font-semibold">

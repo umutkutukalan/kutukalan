@@ -16,7 +16,7 @@ export interface Data {
 
 export const handleViewBlog = (
   blog: Blog,
-  navigate: NavigateFunction
+  navigate: NavigateFunction,
 ): void => {
   const blogSlug = generateSlug(blog.title);
   navigate(`/blogs/${blogSlug}`, {

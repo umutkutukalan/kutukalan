@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useAudioPlayer } from "../context/AudioPlayerContext";
 import ImageReader from "../utils/ImageReader";
 import { useCreateMobilApp } from "../hooks/mobileApp/useCreateMobilApp";
+import { SEO } from "../components/common/SEO";
 
 const CreateMobilApp = () => {
   const { currentTrack } = useAudioPlayer();
@@ -51,6 +52,8 @@ const CreateMobilApp = () => {
     <div
       className={`xl:pb-5 pt-15 lg:pt-5 px-8 md:px-0 ${currentTrack ? "pb-20" : "pb-5"} flex items-center justify-center h-screen`}
     >
+      <SEO title="Mobil Uygulama Oluştur" noIndex={true} />
+
       <div className="h-160 w-2xl flex items-center justify-center overflow-hidden p-5">
         <div className="h-full w-full flex flex-col gap-5">
           <div className="flex items-center gap-5 h-full w-full items-center">

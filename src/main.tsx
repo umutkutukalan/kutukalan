@@ -7,6 +7,7 @@ import { MusicProvider } from "./context/MusicContext.tsx";
 import { AudioPlayerProvider } from "./context/AudioPlayerContext.tsx";
 import { AboutProvider } from "./context/AboutContext.tsx";
 import { UserProvider } from "./context/UserContext.tsx";
+import { HelmetProvider } from "react-helmet-async";
 
 createRoot(document.getElementById("root")!).render(
   <UserProvider>
@@ -14,12 +15,14 @@ createRoot(document.getElementById("root")!).render(
       <MusicProvider>
         <AudioPlayerProvider>
           <StrictMode>
-            <Router>
-              <App />
-            </Router>
+            <HelmetProvider>
+              <Router>
+                <App />
+              </Router>
+            </HelmetProvider>
           </StrictMode>
         </AudioPlayerProvider>
       </MusicProvider>
     </AboutProvider>
-  </UserProvider>
+  </UserProvider>,
 );

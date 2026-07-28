@@ -5,6 +5,7 @@ import BlogList from "../components/blog/BlogList";
 import { useAudioPlayer } from "../context/AudioPlayerContext";
 import { useGetBlogs } from "../hooks/blog/useGetBlogs";
 import LoadingScreen from "../components/LoadingScreen";
+import { SEO } from "../components/common/SEO";
 
 const Blogs = () => {
   const {
@@ -29,12 +30,27 @@ const Blogs = () => {
   }, [getBlogs]);
 
   if (isLoading) {
-    return <LoadingScreen key={location.pathname} />;
+    return (
+      <>
+        <SEO
+          title="Bloglar"
+          description="Yazılım geliştirme, web teknolojileri ve kişisel projeler portfolyosu."
+          canonical="/blog"
+        />
+        <LoadingScreen key={location.pathname} />
+      </>
+    );
   } else if (blogs.length === 0) {
     return (
       <div
         className={`pt-15 px-5 sm:px-10 xl:pb-5 ${currentTrack ? "pb-10" : ""} h-full`}
       >
+        <SEO
+          title="Bloglar"
+          description="Yazılım geliştirme, web teknolojileri ve kişisel projeler portfolyosu."
+          canonical="/blog"
+        />
+
         <BlogHeader />
         <div className="w-full h-full flex flex-col gap-1 mt-5">
           <h2 className=" text-[clamp(1rem,1.6vw,2rem)] 3xl:text-[clamp(1.5rem,1.8vw,2rem)] 4xl:text-[3rem] font-semibold text-gray-300">
@@ -52,6 +68,12 @@ const Blogs = () => {
     <div
       className={`pt-15 lg:pt-10 2xl:pt-20 px-5 sm:px-10 2xl:px-25 xl:pb-5 ${currentTrack ? "pb-10" : ""} h-full`}
     >
+      <SEO
+        title="Bloglar"
+        description="Yazılım geliştirme, web teknolojileri ve kişisel projeler portfolyosu."
+        canonical="/blog"
+      />
+
       <div className="flex flex-col gap-5 3xl:px-20">
         <BlogHeader />
         <BlogList blogs={blogs} onBlogDeleted={() => getBlogs(0, false)} />

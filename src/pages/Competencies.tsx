@@ -11,6 +11,7 @@ import CompetenceParagraphs from "../components/competencepage/CompetenceParagra
 import CompetenceFrontendCards from "../components/competencepage/CompetenceFrontendCards";
 import CompetenceBackendCards from "../components/competencepage/CompetenceBackendCards";
 import Footer from "../components/footer/Footer";
+import { SEO } from "../components/common/SEO";
 gsap.registerPlugin(useGSAP);
 
 export interface CompetenceProps {
@@ -42,6 +43,12 @@ const Competencies = () => {
         currentTrack ? "pb-20" : "pb-5"
       } flex flex-col`}
     >
+      <SEO
+        title="Yetkinlikler"
+        description="Frontend ve backend alanındaki yetkinliklerim. React, Node.js, TypeScript ve daha fazlası."
+        canonical="/competencies"
+      />
+
       <CompetenceHeader userResponse={userResponse} />
       <CompetenceParagraphs
         title={"Estetik ve Modern Arayüzler"}

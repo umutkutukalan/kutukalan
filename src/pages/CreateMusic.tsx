@@ -1,3 +1,4 @@
+import { SEO } from "../components/common/SEO";
 import MusicForm, { type SubmitData } from "../components/musics/MusicForm";
 import { useMusics } from "../hooks/useMusics";
 
@@ -9,7 +10,14 @@ const CreateMusic = () => {
   };
 
   return (
-    <MusicForm mode="create" loading={loading} onSubmit={handleCreateSubmit} />
+    <>
+      <SEO title="Müzik Oluştur" noIndex={true} />
+      <MusicForm
+        mode="create"
+        loading={loading}
+        onSubmit={handleCreateSubmit}
+      />
+    </>
   );
 };
 

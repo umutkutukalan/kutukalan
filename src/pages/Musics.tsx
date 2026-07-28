@@ -3,6 +3,7 @@ import { useMusicContext } from "../hooks/useMusicContext";
 import { useInfiniteScroll } from "../hooks/useInfiniteScroll";
 import MusicList from "../components/musics/MusicList";
 import PlaylistDetail from "../components/musics/PlaylistDetail";
+import { SEO } from "../components/common/SEO";
 
 const Musics = () => {
   const { hasMore, isLoadingMore, loadMoreMusics, fetchMusics } =
@@ -16,6 +17,12 @@ const Musics = () => {
 
   return (
     <div className="pt-15 lg:pt-5 pb-5 px-0 sm:px-5 h-full">
+      <SEO
+        title="Müzikler"
+        description="Hobi olarak yaptığım müziklerin listesi. Keyifli Dinlemeler."
+        canonical="/musics"
+      />
+
       <PlaylistDetail />
       <MusicList />
 

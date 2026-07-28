@@ -4,6 +4,7 @@ import UserDetail from "../components/settings/UserDetail";
 import UserUpdated from "../components/settings/UserUpdated";
 import PlaylistSettings from "../components/settings/PlaylistSettings";
 import { useEffect, useRef, useState } from "react";
+import { SEO } from "../components/common/SEO";
 
 const Settings = () => {
   const { currentTrack } = useAudioPlayer();
@@ -28,6 +29,7 @@ const Settings = () => {
 
   return (
     <>
+      <SEO title="Ayarlar" noIndex={true} />
       <div
         className={`pt-10 px-5 sm:px-10 xl:pb-5 ${
           currentTrack ? "pb-10" : "pb-5"

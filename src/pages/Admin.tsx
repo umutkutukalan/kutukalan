@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useAbout } from "../hooks/useAbout";
 import ImageReader from "../utils/ImageReader";
+import { SEO } from "../components/common/SEO";
 
 export interface FormDataType {
   paragraph: string;
@@ -22,7 +23,7 @@ const Admin = () => {
   };
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     const { name, value } = e.target;
     setFormData((prev) => ({
@@ -40,6 +41,8 @@ const Admin = () => {
 
   return (
     <div className="w-full h-screen p-8 flex items-center justify-center bg-gradient-to-br from-gray-900 to-gray-800">
+      <SEO title="Admin Panel" noIndex={true} />
+
       <div className="w-full max-w-2xl bg-white/10 backdrop-blur-lg rounded-2xl shadow-2xl p-8 border border-white/20">
         <h1 className="text-4xl font-bold text-white mb-8 text-center">
           Admin Panel

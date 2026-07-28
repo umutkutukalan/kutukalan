@@ -7,6 +7,7 @@ import MusicForm, {
   type UpdateMusicPayload,
 } from "../components/musics/MusicForm";
 import { getMusicByIdService } from "../services/musicServices";
+import { SEO } from "../components/common/SEO";
 
 export const UpdateMusic = () => {
   const { id } = useParams();
@@ -32,14 +33,23 @@ export const UpdateMusic = () => {
     await updateMusic(data as UpdateMusicPayload, Number(id));
   };
 
-  if (!music) return <div>Yükleniyor...</div>;
+  if (!music)
+    return (
+      <>
+        <SEO title="Şarkı Düzenle" noIndex={true} />
+        <div>Yükleniyor...</div>
+      </>
+    );
 
   return (
-    <MusicForm
-      mode="update"
-      initialData={mapMusicToPayload(music)}
-      loading={loading}
-      onSubmit={handleUpdateSubmit}
-    />
+    <>
+      <SEO title={`Şarkıyı Düzenle`} noIndex={true} />
+      <MusicForm
+        mode="update"
+        initialData={mapMusicToPayload(music)}
+        loading={loading}
+        onSubmit={handleUpdateSubmit}
+      />
+    </>
   );
 };
