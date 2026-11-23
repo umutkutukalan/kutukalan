@@ -11,7 +11,7 @@ export interface Tech {
 const HomeTables = () => {
   return (
     <div
-      className="w-full h-[clamp(200px,32vw,300px)] 2xl:h-[clamp(400px,32vw,600px)] 3xl:h-[clamp(400px,32vw,500px)] 4xl:h-[clamp(500px,32vw,600px)]
+      className="w-full h-45 sm:h-60 md:h-[clamp(200px,32vw,300px)] 2xl:h-[clamp(400px,32vw,600px)] 3xl:h-[clamp(400px,32vw,500px)] 4xl:h-[clamp(500px,32vw,600px)]
  overflow-hidden relative"
     >
       <div className="absolute inset-0">
@@ -52,7 +52,7 @@ const HomeTables = () => {
                   xl:text-[3rem]
                   2xl:text-[clamp(3rem,6vw,5rem)]
 
-                  max-w-[14rem]
+                  max-w-[24rem]
                   sm:max-w-[20rem]
                   md:max-w-[25rem]
                   lg:max-w-[30rem]
@@ -60,13 +60,13 @@ const HomeTables = () => {
                   2xl:max-w-[48rem]
                   oswald-400
                 "
-              // bg-gradient-to-r from-white via-gray-350 to-gray-500 text-transparent bg-clip-text
+                // bg-gradient-to-r from-white via-gray-350 to-gray-500 text-transparent bg-clip-text
               >
                 ÖZEN, SÜREKLİLİK VE AMAÇ ÜZERİNE
               </h2>
             </div>
             <p
-              className="text-[10px] sm:text-xs 2xl:text-2xl max-w-[15rem] sm:max-w-sm 2xl:max-w-xl
+              className="text-[10px] sm:text-xs 2xl:text-2xl max-w-[24rem] sm:max-w-sm 2xl:max-w-xl
             bg-gradient-to-r from-white via-gray-250 to-gray-400 text-transparent bg-clip-text
             "
             >
@@ -76,22 +76,24 @@ const HomeTables = () => {
           </div>
         </div>
         <div className="w-full h-1/8 z-20 relative">
-          <div className="h-full w-full flex items-center justify-between pb-1 2xl:pb-3">
+          <div className="h-full w-full flex items-center grid grid-cols-9 justify-between pb-1 2xl:pb-3">
             {technologiesForHome.map((tech: Tech, index: number) => {
               const Icon = tech.icon;
               return (
                 <div
                   title={tech.title}
                   key={tech.id}
-                  className={`w-full h-full flex items-center justify-center ${index === technologiesForHome.length - 1
+                  className={`w-full h-full flex items-center justify-center ${
+                    index === technologiesForHome.length - 1
                       ? ""
                       : "border-r border-white/10"
-                    }`}
+                  }`}
                 >
                   {Icon && (
                     <Icon
                       className={`
                     text-xl
+                    sm:text-2xl
                     md:text-3xl
                     2xl:text-5xl
                     4xl:text-6xl

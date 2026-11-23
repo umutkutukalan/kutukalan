@@ -29,13 +29,13 @@ const MusicQueueList = () => {
     if (hasInitializedSelection.current) return;
     if (musics.length === 0) return;
 
-    const picked = getRandomItems(musics, 4);
+    const picked = getRandomItems(musics, 2);
     setSelected(picked);
     hasInitializedSelection.current = true;
   }, [musics]);
 
   const handleShowRandom = () => {
-    const picked = getRandomItems(musics, 4);
+    const picked = getRandomItems(musics, 2);
     setSelected(picked);
   };
 

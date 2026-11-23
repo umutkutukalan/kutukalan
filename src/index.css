@@ -14,7 +14,7 @@ body,
 #root {
   height: 100%;
   min-height: 100svh;
-  background-color: black;
+  background-color: rgb(0, 0, 0);
 }
 
 body {

@@ -10,6 +10,8 @@ import {
   IoVolumeOffOutline,
 } from "react-icons/io5";
 import { useMusicContext } from "../../hooks/useMusicContext";
+import { Link } from "react-router-dom";
+import { GoArrowUpRight } from "react-icons/go";
 
 const MusicBar = () => {
   const {
@@ -76,7 +78,18 @@ const MusicBar = () => {
   const [lastVolume, setLastVolume] = useState(1);
 
   return (
-    <div className="w-full h-full rounded-xl p-4 flex flex-col justify-between overflow-hidden relative">
+    <div className="w-full h-full rounded-xl flex flex-col justify-between overflow-hidden relative">
+      <div className="w-full h-full relative">
+        <div className="absolute right-2 top-4 z-50">
+          <Link
+            to={"musics"}
+            className="flex items-center gap-1 justify-center hover:text-white/100 text-white/80"
+          >
+            <span className="text-xs">Tüm müzikler</span>
+            <GoArrowUpRight className="text-xs" />
+          </Link>
+        </div>
+      </div>
       <div className="absolute inset-0">
         <img
           src={displayTrack?.musicImg}
@@ -84,7 +97,7 @@ const MusicBar = () => {
           className="w-full h-full object-cover brightness-20"
         />
       </div>
-      <div className="w-full h-full flex flex-col justify-between z-100">
+      <div className="w-full h-full flex flex-col justify-between p-4 z-100">
         <div className="flex flex-col gap-3">
           <div className="w-[clamp(10rem,8vw,20rem)] h-[clamp(10rem,8vw,20rem)] 3xl:w-[clamp(15rem,4vw,20rem)] 3xl:h-[clamp(15rem,4vw,20rem)] 4xl:w-[clamp(30rem,4vw,40rem)] 4xl:h-[clamp(30rem,4vw,40rem)] rounded-lg overflow-hidden">
             <img
