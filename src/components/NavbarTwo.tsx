@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { contactList, navbarList } from "../constants";
 
 const NavbarTwo = () => {
   const [isScrolled, setIsScrolled] = useState(false);
+  const location = useLocation();
+  const isHome = location.pathname === "/";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -17,7 +19,9 @@ const NavbarTwo = () => {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 flex h-12 w-full items-center bg-white text-black">
+    <header
+      className={`${isHome ? "bg-white text-black" : "bg-black border-b border-white/20 text-white"} sticky top-0 z-50 flex h-12 w-full items-center`}
+    >
       <div className="flex w-full items-center justify-between px-6">
         <div
           className={`akshar-400 text-lg tracking-[1px] transition-all duration-200 ${
