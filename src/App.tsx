@@ -1,8 +1,6 @@
 import { Route, Routes } from "react-router-dom";
-import Navbar from "./components/Navbar";
 import "./index.css";
 import Home from "./pages/Home";
-import Queque from "./components/Queque";
 import Musics from "./pages/Musics";
 import Admin from "./pages/Admin";
 import CreateMusic from "./pages/CreateMusic";
@@ -21,8 +19,12 @@ import Competencies from "./pages/Competencies";
 import CreateMobilApp from "./pages/CreateMobilApp";
 import LoadingScreen from "./components/LoadingScreen";
 import { UpdateMusic } from "./pages/UpdateMusic";
+import NavbarTwo from "./components/NavbarTwo";
+import { useLocation } from "react-router-dom";
+import type { CSSProperties } from "react";
 
 export const App = () => {
+  const location = useLocation();
   const { user } = useUser();
   const { currentTrack, isPlaying, pause, playTrack } = useAudioPlayer();
 
@@ -41,7 +43,10 @@ export const App = () => {
   return (
     <>
       <div
-        className="w-full flex relative focus:outline-none focus-visible:outline-none h-full"
+        className="relative flex min-h-screen w-full flex-col pb-[var(--player-h)] focus:outline-none focus-visible:outline-none"
+        style={
+          { "--player-h": currentTrack ? "3rem" : "0rem" } as CSSProperties
+        }
         tabIndex={0}
         onKeyDown={(e) => {
           if (
@@ -50,25 +55,17 @@ export const App = () => {
             !location.pathname.startsWith("/settings")
           ) {
             e.preventDefault();
-            if (isPlaying) {
-              pause();
-            } else if (currentTrack) {
-              playTrack(currentTrack);
-            }
+            if (isPlaying) pause();
+            else if (currentTrack) playTrack(currentTrack);
           }
         }}
       >
-        <Navbar />
-        <div className="w-full h-full lg:pl-15 2xl:pl-0 xl:pr-[clamp(15rem,30vw,45rem)] relative">
+        <NavbarTwo />
+
+        {/* h-full yerine flex-1: kalan alanı doldurur */}
+        <div className="relative w-full flex-1">
           <Routes>
-            <Route
-              path="/"
-              element={
-                <>
-                  <Home />
-                </>
-              }
-            />
+            <Route path="/" element={<Home />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/projects/:projectSlug" element={<ProjectDetail />} />
             <Route path="/blogs" element={<Blogs />} />
@@ -87,7 +84,6 @@ export const App = () => {
             )}
           </Routes>
         </div>
-        <Queque />
       </div>
       {currentTrack && <GlobalMusicBar />}
     </>

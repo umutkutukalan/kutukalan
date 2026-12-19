@@ -1,4 +1,5 @@
 import sahnesen from "../assets/images/sahnesen.webp";
+import sahne from "../assets/images/sahne.png";
 import sahnesenbanner from "../assets/images/projectbanner/sahnesenbanner.webp";
 import cozyroom from "../assets/images/cozyroom.webp";
 import iphonechip from "../assets/images/iphonechip.webp";
@@ -20,6 +21,8 @@ import logo2 from "../assets/logo/logo2.png";
 import navbarlogo from "../assets/logo/navbarlogo.png";
 import createMusicImg from "../assets/images/createMusicImg.webp";
 import readmeImg from "../assets/images/readmeImg.webp";
+import dreamy from "../assets/images/dreamy.png";
+import ethereal from "../assets/images/ethereal.png";
 
 import manrunning3 from "../assets/images/manrunning3.webp";
 import runpist from "../assets/images/runpist.webp";
@@ -59,3 +62,4 @@ export { logo, logo2, navbarlogo };
 export { createMusicImg };
 export { readmeImg };
 export { sahnesenbanner, cozyroom };
+export { dreamy, ethereal, sahne };

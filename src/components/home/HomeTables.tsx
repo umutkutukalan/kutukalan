@@ -14,14 +14,6 @@ const HomeTables = () => {
       className="w-full h-45 sm:h-60 md:h-[clamp(200px,32vw,300px)] 2xl:h-[clamp(400px,32vw,600px)] 3xl:h-[clamp(400px,32vw,500px)] 4xl:h-[clamp(500px,32vw,600px)]
  overflow-hidden relative"
     >
-      <div className="absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-transparent z-5"></div>
-        <img
-          src={runpist}
-          alt=""
-          className="object-cover w-full h-full object-[center_35%] select-none"
-        />
-      </div>
       <div className="absolute top-0 left-0 w-full h-full">
         <div className="w-full h-7/8 py-3 sm:px-5 px-3 flex flex-col gap-2 relative">
           <div className="h-full w-full flex flex-col gap-2 text-left z-10">

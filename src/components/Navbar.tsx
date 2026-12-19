@@ -32,12 +32,12 @@ const Navbar = () => {
         className={`
           w-15 hover:w-50 group transition-all
           fixed top-0 left-0 z-100
-          text-white py-5 xl:py-5 
-          ${currentTrack ? "h-full lg:pb-15" : "h-full"}
+          text-white 
+          ${currentTrack ? "h-[calc(100vh-3rem)]" : "h-full"}
           2xl:hidden lg:block hidden
         `}
       >
-        <div className="h-full bg-black border-r border-white/20 rounded-br-lg rounded-tr-lg flex flex-col justify-between pb-2 pt-5">
+        <div className="h-full bg-black border-r border-white/20 flex flex-col justify-between pb-2 pt-5">
           {/* ÜST */}
           <div className="flex flex-col gap-1 overflow-hidden">
             <div className="pb-4">

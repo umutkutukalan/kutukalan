@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Akshar:wght@400;500&display=swap");
 
 @theme {
   --breakpoint-3xl: 1920px;
@@ -26,6 +27,23 @@ body {
   margin: 0;
   padding: 0;
   color: white;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --navbar-h: 3rem; /* NavbarTwo'nun gerçek yüksekliği */
+  --player-h: 0rem; /* App, müzik açıkken 3rem yapar */
+}
+
+.akshar-400 {
+  font-family: "Akshar", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.akshar-300 {
+  font-family: "Akshar", sans-serif;
+  font-weight: 300;
+  font-style: normal;
 }
 
 .tech-marquee {
@@ -53,6 +71,12 @@ body {
 
 .hide-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+.bg-first-page {
+}
+.shadow-box {
+  box-shadow: 10px 12px 15px 0px rgba(0, 0, 0, 0.5);
 }
 
 @keyframes tech-marquee {

@@ -62,7 +62,7 @@ export const GlobalMusicBar = () => {
   };
 
   return (
-    <div className="xl:hidden fixed bottom-0 left-0 w-full bg-[#212121] text-white flex items-center justify-between px-5 lg:px-20 py-2 z-50">
+    <div className="fixed bottom-0 left-0 z-50 flex h-12 w-full items-center justify-between bg-[#212121] px-5 text-white lg:px-20">
       {/* Left section for controls */}
       <div className="xl:w-5/7 md:w-2/3 sm:w-1/3 w-2/3 flex items-center gap-4 md:gap-8">
         <div className="flex items-center gap-8">

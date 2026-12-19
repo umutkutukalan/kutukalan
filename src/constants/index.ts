@@ -19,7 +19,7 @@ import {
   TbBrandThreejs,
   TbMusicPlus,
 } from "react-icons/tb";
-import { LuFiles } from "react-icons/lu";
+import { LuFiles, LuFileUser } from "react-icons/lu";
 import { IoIdCardOutline } from "react-icons/io5";
 import { RxText } from "react-icons/rx";
 import { GoHome } from "react-icons/go";
@@ -52,18 +52,25 @@ import { FaBookOpen } from "react-icons/fa";
 import { FaPersonWalkingLuggage } from "react-icons/fa6";
 
 export const navbarList = [
-  { id: 1, title: "Anasayfa", link: "/", icon: GoHome },
-  { id: 2, title: "Müzikler", link: "/musics", icon: MdOutlineLibraryMusic },
+  { id: 1, title: "Home", engTitle: "home", link: "/", icon: GoHome },
+  {
+    id: 2,
+    title: "Music",
+    engTitle: "music",
+    link: "/musics",
+    icon: MdOutlineLibraryMusic,
+  },
   {
     id: 3,
-    title: "Projeler",
+    title: "Work",
+    engTitle: "Work",
     link: "/projects",
     icon: MdComputer,
   },
   // { id: 4, title: "Skills", link: "/skills", icon: BsBraces },
   {
     id: 4,
-    title: "Bloglar",
+    title: "Notes",
     link: "/blogs",
     icon: LuFiles,
   },
@@ -115,8 +122,8 @@ export const adminNavbarList = [
 ];
 
 export const contactList = [
-  { id: 1, title: "Yetkinlikler", link: "/competencies", icon: BiBookBookmark },
-  // { id: 2, title: "Hakkımda", link: "/about", icon: FiUser },
+  { id: 1, title: "Competence", link: "/competencies", icon: BiBookBookmark },
+  { id: 2, title: "About", link: "/about", icon: LuFileUser },
   // { id: 2, title: "İletişim", link: "/contact", icon: IoMailOutline },
 ];
 
