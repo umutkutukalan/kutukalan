@@ -20,11 +20,11 @@ const NavbarTwo = () => {
 
   return (
     <header
-      className={`${isHome ? "bg-white text-black" : "bg-black border-b border-white/20 text-white"} sticky top-0 z-50 flex h-12 w-full items-center`}
+      className={`${isHome ? "bg-white text-black" : "bg-black border-b border-white/20 text-white"} sticky top-0 z-50 flex h-12 w-full items-center transition-all duration-300 ${isScrolled ? "border-b border-black/10" : "border-b border-white/20"}`}
     >
       <div className="flex w-full items-center justify-between px-6">
         <div
-          className={`akshar-400 text-lg tracking-[1px] transition-all duration-200 ${
+          className={`akshar-400 text-lg tracking-tighter transition-all duration-200 ${
             isScrolled
               ? "opacity-100 translate-y-0"
               : "pointer-events-none opacity-0 translate-y-2"

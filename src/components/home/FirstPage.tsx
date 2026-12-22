@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { dreamy, ethereal, itstime, sahne } from "../../utils";
+import { ethereal, itstime, sahne } from "../../utils";
 import SocialPlatform from "./vehicle/SocialPlatform";
 
 const FirstPage = () => {
@@ -27,7 +27,6 @@ const FirstPage = () => {
   const list = [
     { title: "Vehicle", itemImage: sahne },
     { title: "Vehicle", itemImage: ethereal },
-    { title: "Vehicle", itemImage: dreamy },
     { title: "Vehicle", itemImage: itstime },
     { title: "Vehicle", itemImage: sahne },
   ];
