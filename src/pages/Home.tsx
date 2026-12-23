@@ -6,7 +6,7 @@ import LoadingScreen from "../components/LoadingScreen";
 import { useAboutContext } from "../hooks/useAboutContext";
 import { SEO } from "../components/common/SEO";
 import FirstPage from "../components/home/FirstPage";
-import { sahne, siluet } from "../utils";
+import { sahne } from "../utils";
 
 const Home = () => {
   const { isLoading } = useAboutContext();
@@ -21,10 +21,6 @@ const Home = () => {
       <main className="flex w-full flex-col xl:pb-5">
         <FirstPage />
         <div className="relative w-full h-[calc(100vh)] [overflow-x:clip] bg-white px-6">
-          <div className="absolute -right-40 top-1/2 -translate-y-1/2">
-            <img src={siluet} alt="" className="w-200" />
-          </div>
-
           <div className="w-full h-full flex items-center">
             <div className="w-1/2 h-full flex flex-col gap-15 text-black">
               <h4 className="text-5xl">

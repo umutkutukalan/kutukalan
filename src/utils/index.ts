@@ -24,6 +24,8 @@ import readmeImg from "../assets/images/readmeImg.webp";
 import dreamy from "../assets/images/dreamy.png";
 import ethereal from "../assets/images/ethereal.png";
 import siluet from "../assets/images/siluet.png";
+import runcorso from "../assets/images/runcorso.png";
+import satr from "../assets/images/satr.png";
 
 import manrunning3 from "../assets/images/manrunning3.webp";
 import runpist from "../assets/images/runpist.webp";
@@ -63,4 +65,4 @@ export { logo, logo2, navbarlogo };
 export { createMusicImg };
 export { readmeImg };
 export { sahnesenbanner, cozyroom };
-export { dreamy, ethereal, sahne, siluet };
+export { dreamy, ethereal, sahne, siluet, runcorso, satr };
